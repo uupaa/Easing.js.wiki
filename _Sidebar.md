@@ -1,3 +1,4 @@
 [Home](./Home)
 
-- [API](./API)
+- [API](./Easing)
+- [Examples](./Examples)
