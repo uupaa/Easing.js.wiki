@@ -1,4 +1,9 @@
+# API
 
+Easing オブジェクトは WebModule 名前空間に配置されています。  
+利用時は `window.WebModule.Easing.xxx` と記述してください。
+
+----
 
 ```js
 Easing["functions"] = {
